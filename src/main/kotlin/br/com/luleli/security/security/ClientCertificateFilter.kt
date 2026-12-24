@@ -12,7 +12,7 @@ import java.security.cert.X509Certificate
 class ClientCertificateFilter : OncePerRequestFilter() {
 
     @Value("\${security.certificate.validation.enabled:true}")
-    private var validationEnabled: Boolean = false
+    var validationEnabled: Boolean = true
 
     override fun doFilterInternal(
         request: HttpServletRequest,
