@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lldslizsb.droiddetective",
+      "sha256_cert_fingerprints": [
+        "03:78:A8:08:85:9B:19:70:6D:71:F3:90:C2:5D:4E:14:E0:59:71:A1:10:5F:CA:17:DC:87:89:D5:BD:37:D3:5E"
+      ]
+    }
+  }
+]
